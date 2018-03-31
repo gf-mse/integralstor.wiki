@@ -1,3 +1,5 @@
+* copied from: [integralstor/wiki/Interesting-links](https://github.com/integralstor/integralstor/wiki/Interesting-links..)
+
 ### Dedup
 
 * Dedupe – be careful! - http://www.zfsbuild.com/2011/11/18/dedupe-be-careful/
